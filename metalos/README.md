@@ -4,6 +4,23 @@
 
 **Status:** Completed &nbsp;·&nbsp; **Years:** 2025 &nbsp;·&nbsp; **Role:** Business analysis → build
 **Domain:** Operations system + website &nbsp;·&nbsp; **Source code:** private (client work)
+**Live link:** [Machinya Logistics website](https://machinya-logistics.vercel.app/about)
+
+![Machinya Logistics website home](images/website-home.png)
+
+![Materials the yard buys](images/website-materials.png)
+
+![What the yard sells](images/website-selling.png)
+
+![MetalOS workspace chooser](images/workspace-chooser.png)
+
+![MetalOS operations dashboard](images/dashboard.png)
+
+![MetalOS point of sale](images/pos.png)
+
+![FarmOS dashboard](images/farmos-dashboard.png)
+
+![MetalOS sign-in](images/login.png)
 
 ## The problem
 

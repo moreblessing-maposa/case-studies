@@ -5,7 +5,11 @@
 **Status:** Completed &nbsp;·&nbsp; **Years:** 2025–2026 &nbsp;·&nbsp; **Role:** Business analysis → build
 **Domain:** POS & business system &nbsp;·&nbsp; **Source code:** private (client work)
 
-![GrillOS dashboard](images/overview.png)
+![GrillOS dashboard](images/dashboard.png)
+
+![GrillOS point of sale](images/pos.png)
+
+![GrillOS finance](images/finance.png)
 
 ## The problem
 
