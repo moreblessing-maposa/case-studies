@@ -3,7 +3,7 @@
 > Commission query platform for insurance agents and admins. Submissions, statements, rates and enquiry tracking in one place.
 
 **Status:** Live &nbsp;·&nbsp; **Years:** 2025–2026 &nbsp;·&nbsp; **Role:** Business analysis → build
-**Live link:** [query-hub-portal.vercel.app](https://query-hub-portal.vercel.app) &nbsp;·&nbsp; **Source code:** private (workplace system)
+**Source code:** private (workplace system)
 
 ![Query Hub commission queries](images/queries.png)
 
