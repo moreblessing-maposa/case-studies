@@ -20,8 +20,6 @@ Portfolio: [moreblessing-maposa.vercel.app](https://moreblessing-maposa.vercel.a
 | [GrillOS](grillos/) | POS & business system | Business analysis → build | React · TypeScript · Supabase · Offline-first |
 | [Car Wash OS](car-wash-os/) | Business management system | Business analysis → build | TanStack Start · React · TypeScript · Supabase |
 
-Car Wash OS is still marked DRAFT until written consent for public naming and screenshots.
-
 More projects are on the [portfolio](https://moreblessing-maposa.vercel.app); case studies for them will be added here as screenshots become available.
 
 ---

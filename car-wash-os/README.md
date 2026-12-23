@@ -2,11 +2,8 @@
 
 > Wash POS, shop POS, finance, staff roles and receipt history in one BMS for a Harare car wash.
 
-**Status:** Live &nbsp;·&nbsp; **DRAFT:** public naming and screenshots stay draft until written consent
-**Years:** 2026 &nbsp;·&nbsp; **Role:** Business analysis → build
+**Status:** Live &nbsp;·&nbsp; **Years:** 2026 &nbsp;·&nbsp; **Role:** Business analysis → build
 **Domain:** Business management system &nbsp;·&nbsp; **Source code:** private (client work)
-
-These screenshots are the current portfolio captures. They stay draft and are not cleared as published proof until written consent.
 
 ![Car Wash OS executive dashboard](images/dashboard-all-business.png)
 
