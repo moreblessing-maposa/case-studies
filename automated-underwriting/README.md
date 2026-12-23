@@ -1,9 +1,13 @@
 # Automated Underwriting
 
-> Random-forest model that recommends Accept, Load or Decline for life and funeral underwriting, served through an API.
+> Machine learning model that recommends Accept, Load or Decline for life and funeral underwriting.
 
 **Status:** Prototype &nbsp;·&nbsp; **Years:** 2025 &nbsp;·&nbsp; **Role:** Data → machine learning
 **Domain:** Life & Funeral Insurance &nbsp;·&nbsp; **Source code:** private
+
+![Automated underwriting dashboard](images/dashboard.png)
+
+![Underwrite form with synthetic applicant data](images/underwrite-form.png)
 
 ## The problem
 
