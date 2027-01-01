@@ -11,6 +11,12 @@ Portfolio: [moreblessing-maposa.vercel.app](https://moreblessing-maposa.vercel.a
 | [Query Hub](query-hub/) | Insurance · Commissions | Business analysis → build | React · TypeScript · Supabase |
 | [Automated Underwriting](automated-underwriting/) | Life & Funeral Insurance | Data → machine learning | Python · scikit-learn · FastAPI |
 | [Commission Statement Automation](commission-statement-automation/) | Insurance · Commissions | Analysis → automation | Python · pandas · Excel |
+| [Premium & Cash Reconciliation Pipelines](premium-cash-reconciliation/) | Insurance · Finance Operations | Data engineering → reporting | Python · pandas · Excel |
+| [CoverPro](coverpro/) | Life Insurance | Business analysis → build | React · TypeScript · Supabase |
+| [Workbook Studio](workbook-studio/) | Data & Excel Automation | Automation → build | Python · FastAPI · React |
+| [Mor Media OS](mor-media-os/) | AI · Content Operations | Architecture → build | Python · FastAPI · LLM Pipelines |
+| [Discover OS](discover-os/) | AI · Recommendations | Product → build | Machine Learning · React · TypeScript |
+| [MorCareer](morcareer/) | Data · Decision Scoring | Data product → build | Python · APIs · Scoring Models |
 
 ## MorTech: client and business systems
 
@@ -19,8 +25,10 @@ Portfolio: [moreblessing-maposa.vercel.app](https://moreblessing-maposa.vercel.a
 | [MetalOS](metalos/) | Operations system + website | Business analysis → build | React · TypeScript · Supabase |
 | [GrillOS](grillos/) | POS & business system | Business analysis → build | React · TypeScript · Supabase · Offline-first |
 | [Car Wash OS](car-wash-os/) | Business management system | Business analysis → build | TanStack Start · React · TypeScript · Supabase |
-
-More projects are on the [portfolio](https://moreblessing-maposa.vercel.app); case studies for them will be added here as screenshots become available.
+| [BuildCore](buildcore/) | Business management system | Requirements → build | React · TypeScript · Vite |
+| [Stand OS](stand-os/) | Real estate platform | Business analysis → build | React · TypeScript · Supabase |
+| [Business Websites & Digital Platforms](business-websites-digital-platforms/) | Digital platforms | Design → build | Web · Digital Platforms |
+| [DevFlow](devflow/) | Productivity tool | Product design → build | React · TypeScript |
 
 ---
 
