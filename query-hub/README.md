@@ -5,10 +5,6 @@
 **Status:** Live &nbsp;·&nbsp; **Years:** 2025–2026 &nbsp;·&nbsp; **Role:** Business analysis → build
 **Source code:** private (workplace system)
 
-![Query Hub commission queries](images/queries.png)
-
-![Query Hub submit workspace](images/queries-workspace.png)
-
 ![Query Hub file upload](images/upload.png)
 
 ## The problem
