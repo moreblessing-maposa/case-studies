@@ -13,7 +13,7 @@ HOW TO USE THIS TEMPLATE
 
 > One sentence: what it is and who it is for.
 
-**Status:** Live / Completed / In development / Prototype &nbsp;·&nbsp; **Year:** 20XX &nbsp;·&nbsp; **Role:** e.g. Business analysis → build
+**Status:** Live / Completed / In development / Prototype / Proof of concept &nbsp;·&nbsp; **Year:** 20XX &nbsp;·&nbsp; **Role:** e.g. Business analysis → build
 **Live link:** [add link if public](https://example.com) &nbsp;·&nbsp; **Source code:** private (client work)
 
 ![Screenshot, with fake or blurred data](images/overview.png)
